@@ -19,6 +19,7 @@ html,
 body {
     min-height: 100%;
     background-color: darkgray;
+    font-family: var(--fonte1);
 }
 
 
@@ -26,11 +27,10 @@ header {
     background-color: black;
     color: white;
     text-align: center;
-    font-family: var(--fonte1);
+    font-family: var(--fonte2);
 }
 
 header>h1 {
-    font-family: var(--fonte2);
     font-variant: small-caps;
     font-size: 6em;
     font-weight: bold;
@@ -57,6 +57,7 @@ section {
     padding: 10vh 0 10vh 30px;
     line-height: 2em;
     font-family: var(--fonte3);
+    font-size: 3.5vw;
 }
 
 section.normal {
@@ -65,6 +66,8 @@ section.normal {
 }
 
 section.imagem {
+    display: inline-block;
+    padding: 5px;
     background-color: rgb(50, 50, 50);
     color: white;
 }
