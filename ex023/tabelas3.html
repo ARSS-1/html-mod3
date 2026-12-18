@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+            padding: 5px 10px;
+        }
+
+        td.num {
+            text-align: right;
+        }
+
+        thead,
+        tfoot {
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Minha Terceira Tabela</h1>
+    <!--
+    TABELAS GRANDES:
+    TABLE
+        T-HEAD
+            TR, TD, TH
+        T-BODY
+            TR, TD, TH
+        T-FOOT
+            TR, TD, TH
+    -->
+
+    <table>
+        <thead> <!-- CABEÇA -->
+            <tr>
+                <th>Estado</th>
+                <th>População</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="num">45,919,049</td>
+            </tr>
+
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="num">21,168,791</td>
+            </tr>
+
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="num">17,264,943</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th>Total de Habitantes</th>
+                <td class="num"><strong>84,352,783</strong></td>
+            </tr>
+        </tfoot>
+
+
+    </table>
+
+</body>
+
+</html>
